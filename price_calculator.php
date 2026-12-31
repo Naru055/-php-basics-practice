@@ -6,7 +6,7 @@ $tax_rate = 0.1;
 
 //計算処理
 $subtotal = $price * $quantity;
-$tax_amount = $subtotal* $tax_rate;
+$tax_amount = $subtotal * $tax_rate;
 $total = $subtotal + $tax_amount;
 
 //結果の表示
